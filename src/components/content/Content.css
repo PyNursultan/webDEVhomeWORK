@@ -1,0 +1,15 @@
+.content {
+  padding: 20px;
+  background-color: #f4f4f4;
+  text-align: center;
+  height: 560px;
+}
+
+.content__title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.content__text {
+  font-size: 18px;
+}
